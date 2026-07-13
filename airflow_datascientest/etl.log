@@ -1,0 +1,297 @@
+2026-06-02 22:31:14,714 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:31:16,413 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=%5B'paris',%20'london',%20'new%20york'%5D&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 401 108
+2026-06-02 22:31:41,692 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:31:41,874 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=%5B'paris',%20'london',%20'new%20york'%5D&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 401 108
+2026-06-02 22:31:41,875 - ERROR - Failed API for new york - status 401
+2026-06-02 22:33:15,376 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:33:15,566 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=%5B'paris',%20'london',%20'new%20york'%5D&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 401 108
+2026-06-02 22:33:15,567 - ERROR - Failed API for new york - status 401
+2026-06-02 22:33:51,255 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:33:51,483 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 22:34:11,569 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:34:11,775 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 22:44:36,537 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:44:36,744 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 22:47:29,030 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:47:29,210 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 22:48:52,246 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:48:52,368 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 22:49:10,915 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 22:49:11,042 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 22:49:11,044 - INFO - Data saved for new york at 2026-06-02 -> ./raw_files/new york_2026-06-02.json
+2026-06-02 23:00:31,944 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:00:32,138 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:00:32,141 - INFO - Data saved for paris at 2026-06-02 -> ./raw_files/paris_2026-06-02.json
+2026-06-02 23:02:16,453 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:02:16,662 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:02:16,665 - INFO - Data saved for paris at 2026-06-02 -> ./raw_files/paris_2026-06-02.json
+2026-06-02 23:04:14,257 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:04:14,384 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:04:14,386 - INFO - Data saved for paris at 2026-06-02 -> ./raw_files/paris_2026-06-02.json
+2026-06-02 23:04:14,388 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:04:14,515 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:04:14,518 - INFO - Data saved for london at 2026-06-02 -> ./raw_files/london_2026-06-02.json
+2026-06-02 23:04:14,519 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:04:14,637 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:04:14,642 - INFO - Data saved for new york at 2026-06-02 -> ./raw_files/new york_2026-06-02.json
+2026-06-02 23:05:43,021 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:05:43,151 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:05:43,152 - INFO - Data saved for paris at 2026-06-02 23:05:43 -> ./raw_files/paris_2026-06-02 23:05:43.json
+2026-06-02 23:05:43,154 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:05:43,282 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:05:43,287 - INFO - Data saved for london at 2026-06-02 23:05:43 -> ./raw_files/london_2026-06-02 23:05:43.json
+2026-06-02 23:05:43,288 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:05:43,412 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:05:43,415 - INFO - Data saved for new york at 2026-06-02 23:05:43 -> ./raw_files/new york_2026-06-02 23:05:43.json
+2026-06-02 23:08:55,081 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:08:55,294 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:08:55,298 - INFO - Data saved for paris at 2026-06-02 23:08:55 -> ./raw_files/paris_2026-06-02 23:08:55.json
+2026-06-02 23:08:55,302 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:08:55,450 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:08:55,456 - INFO - Data saved for london at 2026-06-02 23:08:55 -> ./raw_files/london_2026-06-02 23:08:55.json
+2026-06-02 23:08:55,458 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:08:55,642 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:08:55,647 - INFO - Data saved for new york at 2026-06-02 23:08:55 -> ./raw_files/new york_2026-06-02 23:08:55.json
+2026-06-02 23:10:28,723 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:10:28,859 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:10:28,860 - INFO - Data saved for paris at 2026-06-02 23:10:28 -> ./raw_files/paris_2026-06-02 23:10:28.json
+2026-06-02 23:10:28,862 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:10:29,005 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:10:29,011 - INFO - Data saved for london at 2026-06-02 23:10:28 -> ./raw_files/london_2026-06-02 23:10:28.json
+2026-06-02 23:10:29,013 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:10:29,146 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:10:29,149 - INFO - Data saved for new york at 2026-06-02 23:10:28 -> ./raw_files/new york_2026-06-02 23:10:28.json
+2026-06-02 23:12:14,606 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:12:14,763 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:12:14,769 - INFO - Data saved for paris at 2026-06-02 23:12:14 -> ./raw_files/paris_2026-06-02 23:12:14.json
+2026-06-02 23:12:14,775 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:12:14,926 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:12:14,931 - INFO - Data saved for london at 2026-06-02 23:12:14 -> ./raw_files/london_2026-06-02 23:12:14.json
+2026-06-02 23:12:14,933 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:12:15,111 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:12:15,116 - INFO - Data saved for new york at 2026-06-02 23:12:14 -> ./raw_files/new york_2026-06-02 23:12:14.json
+2026-06-02 23:14:08,902 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:14:09,092 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:14:09,095 - INFO - Data saved for paris at 2026-06-02 23:14:08 -> ./raw_files/paris_2026-06-02 23:14:08.json
+2026-06-02 23:14:09,098 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:14:09,294 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:14:09,300 - INFO - Data saved for london at 2026-06-02 23:14:08 -> ./raw_files/london_2026-06-02 23:14:08.json
+2026-06-02 23:14:09,303 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:14:09,477 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:14:09,483 - INFO - Data saved for new york at 2026-06-02 23:14:08 -> ./raw_files/new york_2026-06-02 23:14:08.json
+2026-06-02 23:14:33,585 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:14:33,794 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:14:33,797 - INFO - Data saved for paris at 2026-06-02 23:14:33 -> ./raw_files/paris_2026-06-02 23:14:33.json
+2026-06-02 23:14:33,800 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:14:33,982 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:14:33,988 - INFO - Data saved for london at 2026-06-02 23:14:33 -> ./raw_files/london_2026-06-02 23:14:33.json
+2026-06-02 23:14:33,990 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:14:34,174 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:14:34,179 - INFO - Data saved for new york at 2026-06-02 23:14:33 -> ./raw_files/new york_2026-06-02 23:14:33.json
+2026-06-02 23:15:10,873 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:15:11,007 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:15:11,009 - INFO - Data saved for paris at 2026-06-02 23:15:10 -> ./app/raw_files/paris_2026-06-02 23:15:10.json
+2026-06-02 23:15:11,011 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:15:11,137 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:15:11,141 - INFO - Data saved for london at 2026-06-02 23:15:10 -> ./app/raw_files/london_2026-06-02 23:15:10.json
+2026-06-02 23:15:11,142 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:15:11,272 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:15:11,275 - INFO - Data saved for new york at 2026-06-02 23:15:10 -> ./app/raw_files/new york_2026-06-02 23:15:10.json
+2026-06-02 23:16:52,470 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:16:52,630 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 515
+2026-06-02 23:16:52,634 - INFO - Data saved for paris at 2026-06-02 23:16:52 -> ./app/raw_files/paris_2026-06-02 23:16:52.json
+2026-06-02 23:16:52,639 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:16:52,805 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:16:52,809 - INFO - Data saved for london at 2026-06-02 23:16:52 -> ./app/raw_files/london_2026-06-02 23:16:52.json
+2026-06-02 23:16:52,810 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:16:53,000 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:16:53,006 - INFO - Data saved for new york at 2026-06-02 23:16:52 -> ./app/raw_files/new york_2026-06-02 23:16:52.json
+2026-06-02 23:19:09,465 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:19:09,599 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 515
+2026-06-02 23:19:09,601 - INFO - Data saved for paris at 2026-06-02 23:19:09 -> ./app/raw_files/paris_2026-06-02 23:19:09.json
+2026-06-02 23:19:09,603 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:19:09,764 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:19:09,770 - INFO - Data saved for london at 2026-06-02 23:19:09 -> ./app/raw_files/london_2026-06-02 23:19:09.json
+2026-06-02 23:19:09,773 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:19:09,915 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:19:09,919 - INFO - Data saved for new york at 2026-06-02 23:19:09 -> ./app/raw_files/new york_2026-06-02 23:19:09.json
+2026-06-02 23:20:12,815 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:20:12,992 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 515
+2026-06-02 23:20:12,994 - INFO - Data saved for paris at 2026-06-02 23:20:12 -> ./app/raw_files/paris_2026-06-02 23:20:12.json
+2026-06-02 23:20:12,996 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:20:13,191 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:20:13,196 - INFO - Data saved for london at 2026-06-02 23:20:12 -> ./app/raw_files/london_2026-06-02 23:20:12.json
+2026-06-02 23:20:13,199 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:20:13,387 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-02 23:20:13,392 - INFO - Data saved for new york at 2026-06-02 23:20:12 -> ./app/raw_files/new york_2026-06-02 23:20:12.json
+2026-06-02 23:22:51,104 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:22:51,367 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 514
+2026-06-02 23:22:51,369 - INFO - Data saved for paris at 2026-06-02 23:22:51 -> ./app/raw_files/paris_2026-06-02 23:22:51.json
+2026-06-02 23:22:51,372 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:22:51,628 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:22:51,636 - INFO - Data saved for london at 2026-06-02 23:22:51 -> ./app/raw_files/london_2026-06-02 23:22:51.json
+2026-06-02 23:22:51,640 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:22:51,890 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 527
+2026-06-02 23:22:51,894 - INFO - Data saved for new york at 2026-06-02 23:22:51 -> ./app/raw_files/new york_2026-06-02 23:22:51.json
+2026-06-02 23:25:36,656 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:25:36,887 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 23:25:36,889 - INFO - Data saved for paris at 2026-06-02 23:25:36 -> ./app/raw_files/paris_2026-06-02 23:25:36.json
+2026-06-02 23:25:36,892 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:25:37,149 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:25:37,155 - INFO - Data saved for london at 2026-06-02 23:25:36 -> ./app/raw_files/london_2026-06-02 23:25:36.json
+2026-06-02 23:25:37,157 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:25:37,434 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 527
+2026-06-02 23:25:37,437 - INFO - Data saved for new york at 2026-06-02 23:25:36 -> ./app/raw_files/new york_2026-06-02 23:25:36.json
+2026-06-02 23:26:29,068 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:26:29,328 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 23:26:29,331 - INFO - Data saved for paris at 2026-06-02 23:26:29 -> ./app/raw_files/paris_2026-06-02 23:26:29.json
+2026-06-02 23:26:29,335 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:26:29,568 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:26:29,572 - INFO - Data saved for london at 2026-06-02 23:26:29 -> ./app/raw_files/london_2026-06-02 23:26:29.json
+2026-06-02 23:26:29,573 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:26:29,760 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:26:29,763 - INFO - Data saved for new york at 2026-06-02 23:26:29 -> ./app/raw_files/new york_2026-06-02 23:26:29.json
+2026-06-02 23:28:45,179 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:28:45,484 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 23:28:45,486 - INFO - Data saved for paris at 2026-06-02 23:28:45 -> ./app/raw_files/paris_2026-06-02 23:28:45.json
+2026-06-02 23:28:45,488 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:28:45,679 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:28:45,683 - INFO - Data saved for london at 2026-06-02 23:28:45 -> ./app/raw_files/london_2026-06-02 23:28:45.json
+2026-06-02 23:28:45,685 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:28:45,930 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:28:45,936 - INFO - Data saved for new york at 2026-06-02 23:28:45 -> ./app/raw_files/new york_2026-06-02 23:28:45.json
+2026-06-02 23:33:03,509 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:33:03,723 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 23:33:03,725 - INFO - Data saved for paris at 2026-06-02 23:33:03 -> ./app/raw_files/paris_2026-06-02 23:33:03.json
+2026-06-02 23:33:03,727 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:33:03,923 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:33:03,927 - INFO - Data saved for london at 2026-06-02 23:33:03 -> ./app/raw_files/london_2026-06-02 23:33:03.json
+2026-06-02 23:33:03,929 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:33:04,119 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:33:04,122 - INFO - Data saved for new york at 2026-06-02 23:33:03 -> ./app/raw_files/new york_2026-06-02 23:33:03.json
+2026-06-02 23:34:20,596 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:34:20,815 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-02 23:34:20,817 - INFO - Data saved for paris at 2026-06-02 23:34:20 -> ./app/raw_files/paris_2026-06-02 23:34:20.json
+2026-06-02 23:34:20,819 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:34:21,030 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:34:21,033 - INFO - Data saved for london at 2026-06-02 23:34:20 -> ./app/raw_files/london_2026-06-02 23:34:20.json
+2026-06-02 23:34:21,035 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-02 23:34:21,215 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-02 23:34:21,218 - INFO - Data saved for new york at 2026-06-02 23:34:20 -> ./app/raw_files/new york_2026-06-02 23:34:20.json
+2026-06-22 13:39:25,437 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-22 13:39:25,638 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 512
+2026-06-22 13:39:25,641 - INFO - Data saved for paris at 2026-06-22 13:39:25 -> ./app/raw_files/paris_2026-06-22 13:39:25.json
+2026-06-22 13:39:25,644 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-22 13:39:25,829 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 525
+2026-06-22 13:39:25,835 - INFO - Data saved for london at 2026-06-22 13:39:25 -> ./app/raw_files/london_2026-06-22 13:39:25.json
+2026-06-22 13:39:25,837 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-22 13:39:26,016 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-22 13:39:26,021 - INFO - Data saved for new york at 2026-06-22 13:39:25 -> ./app/raw_files/new york_2026-06-22 13:39:25.json
+2026-06-23 14:21:45,192 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:21:45,397 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-23 14:21:45,400 - INFO - Data saved for paris at 2026-06-23 14:21:45 -> ./app/raw_files/paris_2026-06-23 14:21:45.json
+2026-06-23 14:21:45,403 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:21:45,586 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:21:45,592 - INFO - Data saved for london at 2026-06-23 14:21:45 -> ./app/raw_files/london_2026-06-23 14:21:45.json
+2026-06-23 14:21:45,595 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:21:45,770 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 529
+2026-06-23 14:21:45,774 - INFO - Data saved for new york at 2026-06-23 14:21:45 -> ./app/raw_files/new york_2026-06-23 14:21:45.json
+2026-06-23 14:30:38,545 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:30:38,767 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-23 14:30:38,770 - INFO - Data saved for paris at 2026-06-23 14:30:38 -> ./app/raw_files/paris_2026-06-23 14:30:38.json
+2026-06-23 14:30:38,772 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:30:38,961 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:30:38,967 - INFO - Data saved for london at 2026-06-23 14:30:38 -> ./app/raw_files/london_2026-06-23 14:30:38.json
+2026-06-23 14:30:38,969 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:30:39,154 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 529
+2026-06-23 14:30:39,160 - INFO - Data saved for new york at 2026-06-23 14:30:38 -> ./app/raw_files/new york_2026-06-23 14:30:38.json
+2026-06-23 14:33:17,378 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:33:17,513 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 516
+2026-06-23 14:33:17,518 - INFO - Data saved for paris at 2026-06-23 14:33:17 -> ./app/raw_files/paris_2026-06-23 14:33:17.json
+2026-06-23 14:33:17,521 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:33:17,700 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:33:17,706 - INFO - Data saved for london at 2026-06-23 14:33:17 -> ./app/raw_files/london_2026-06-23 14:33:17.json
+2026-06-23 14:33:17,709 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:33:17,890 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 529
+2026-06-23 14:33:17,893 - INFO - Data saved for new york at 2026-06-23 14:33:17 -> ./app/raw_files/new york_2026-06-23 14:33:17.json
+2026-06-23 14:39:16,374 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:39:16,636 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:39:16,639 - INFO - Data saved for paris at 2026-06-23 14:39:16 -> ./app/raw_files/paris_2026-06-23 14:39:16.json
+2026-06-23 14:39:16,642 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:39:16,886 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:39:16,892 - INFO - Data saved for london at 2026-06-23 14:39:16 -> ./app/raw_files/london_2026-06-23 14:39:16.json
+2026-06-23 14:39:16,895 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:39:17,143 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:39:17,146 - INFO - Data saved for new york at 2026-06-23 14:39:16 -> ./app/raw_files/new york_2026-06-23 14:39:16.json
+2026-06-23 14:40:14,426 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:40:14,697 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:40:14,700 - INFO - Data saved for paris at 2026-06-23 14:40:14 -> ./app/raw_files/paris_2026-06-23 14:40:14.json
+2026-06-23 14:40:14,703 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:40:14,932 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:40:14,937 - INFO - Data saved for london at 2026-06-23 14:40:14 -> ./app/raw_files/london_2026-06-23 14:40:14.json
+2026-06-23 14:40:14,940 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:40:15,182 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:40:15,189 - INFO - Data saved for new york at 2026-06-23 14:40:14 -> ./app/raw_files/new york_2026-06-23 14:40:14.json
+2026-06-23 14:40:53,421 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:40:53,667 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:40:53,670 - INFO - Data saved for paris at 2026-06-23 14:40:53 -> ./app/raw_files/paris_2026-06-23 14:40:53.json
+2026-06-23 14:40:53,673 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:40:53,919 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:40:53,924 - INFO - Data saved for london at 2026-06-23 14:40:53 -> ./app/raw_files/london_2026-06-23 14:40:53.json
+2026-06-23 14:40:53,927 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:40:54,171 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:40:54,176 - INFO - Data saved for new york at 2026-06-23 14:40:53 -> ./app/raw_files/new york_2026-06-23 14:40:53.json
+2026-06-23 14:47:46,316 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:47:46,577 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:47:46,579 - INFO - Data saved for paris at 2026-06-23 14:47:46 -> ./app/raw_files/paris_2026-06-23 14:47:46.json
+2026-06-23 14:47:46,582 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:47:46,824 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 520
+2026-06-23 14:47:46,830 - INFO - Data saved for london at 2026-06-23 14:47:46 -> ./app/raw_files/london_2026-06-23 14:47:46.json
+2026-06-23 14:47:46,833 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:47:47,086 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:47:47,091 - INFO - Data saved for new york at 2026-06-23 14:47:46 -> ./app/raw_files/new york_2026-06-23 14:47:46.json
+2026-06-23 14:49:28,276 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:49:28,495 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:49:28,498 - INFO - Data saved for paris at 2026-06-23 14:49:28 -> ./app/raw_files/paris_2026-06-23 14:49:28.json
+2026-06-23 14:49:28,501 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:49:28,747 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 520
+2026-06-23 14:49:28,755 - INFO - Data saved for london at 2026-06-23 14:49:28 -> ./app/raw_files/london_2026-06-23 14:49:28.json
+2026-06-23 14:49:28,759 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:49:29,001 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:49:29,006 - INFO - Data saved for new york at 2026-06-23 14:49:28 -> ./app/raw_files/new york_2026-06-23 14:49:28.json
+2026-06-23 14:52:58,737 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:52:58,991 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 511
+2026-06-23 14:52:58,993 - INFO - Data saved for paris at 2026-06-23 14:52:58 -> ./app/raw_files/paris_2026-06-23 14:52:58.json
+2026-06-23 14:52:58,996 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:52:59,242 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:52:59,250 - INFO - Data saved for london at 2026-06-23 14:52:58 -> ./app/raw_files/london_2026-06-23 14:52:58.json
+2026-06-23 14:52:59,254 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:52:59,474 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:52:59,479 - INFO - Data saved for new york at 2026-06-23 14:52:58 -> ./app/raw_files/new york_2026-06-23 14:52:58.json
+2026-06-23 14:54:27,652 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:54:27,925 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 511
+2026-06-23 14:54:27,928 - INFO - Data saved for paris at 2026-06-23 14:54:27 -> ./app/raw_files/paris_2026-06-23 14:54:27.json
+2026-06-23 14:54:27,931 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:54:28,138 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:54:28,144 - INFO - Data saved for london at 2026-06-23 14:54:27 -> ./app/raw_files/london_2026-06-23 14:54:27.json
+2026-06-23 14:54:28,146 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:54:28,386 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:54:28,393 - INFO - Data saved for new york at 2026-06-23 14:54:27 -> ./app/raw_files/new york_2026-06-23 14:54:27.json
+2026-06-23 14:55:17,180 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:55:17,429 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 511
+2026-06-23 14:55:17,433 - INFO - Data saved for paris at 2026-06-23 14:55:17 -> ./app/raw_files/paris_2026-06-23 14:55:17.json
+2026-06-23 14:55:17,436 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:55:17,689 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:55:17,695 - INFO - Data saved for london at 2026-06-23 14:55:17 -> ./app/raw_files/london_2026-06-23 14:55:17.json
+2026-06-23 14:55:17,698 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:55:17,941 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 528
+2026-06-23 14:55:17,947 - INFO - Data saved for new york at 2026-06-23 14:55:17 -> ./app/raw_files/new york_2026-06-23 14:55:17.json
+2026-06-23 14:58:07,396 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:58:07,601 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=paris&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 511
+2026-06-23 14:58:07,604 - INFO - Data saved for paris at 2026-06-23 14:58:07 -> ./app/raw_files/paris_2026-06-23 14:58:07.json
+2026-06-23 14:58:07,606 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:58:07,855 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=london&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 519
+2026-06-23 14:58:07,861 - INFO - Data saved for london at 2026-06-23 14:58:07 -> ./app/raw_files/london_2026-06-23 14:58:07.json
+2026-06-23 14:58:07,864 - DEBUG - Starting new HTTPS connection (1): api.openweathermap.org:443
+2026-06-23 14:58:08,112 - DEBUG - https://api.openweathermap.org:443 "GET /data/2.5/weather?q=new%20york&appid=d75d4e6b669ee2ab7247ad96cd950e74 HTTP/1.1" 200 526
+2026-06-23 14:58:08,118 - INFO - Data saved for new york at 2026-06-23 14:58:07 -> ./app/raw_files/new york_2026-06-23 14:58:07.json

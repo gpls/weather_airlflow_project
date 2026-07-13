@@ -1,0 +1,8 @@
+app/clean_data/data.csv
+app/clean_data/features.csv
+app/clean_data/fulldata.csv
+app/clean_data/target.csv
+venv/
+.env
+__pycache__/
+logs/scheduler/
